@@ -70,7 +70,7 @@ Dashboard shows the new counts (by status, team, month)
 ## How to import
 
 1. In Power Apps, select an environment with Dataverse (a free Developer Plan environment works).
-2. Go to **Solutions** > **Import solution** and choose `solution/LeaveRequestApp_1_0_0_1.zip`.
+2. Go to **Solutions** > **Import solution** and choose `solutions/LeaveRequestApp_1_0_0_1.zip`.
 3. Set up the connections it asks for (Dataverse, Office 365 Outlook, Approvals).
 4. Turn on the **Leave Request Approval** flow and open the app.
 

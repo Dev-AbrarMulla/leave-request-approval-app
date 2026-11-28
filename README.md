@@ -69,16 +69,6 @@ Dashboard shows the new counts (by status, team, month)
 | **Employee notification** | ![Employee notification](screenshots/04-employee-notification.png) |
 | **Dashboard** | ![Dashboard](screenshots/05-dashboard.png) |
 
-## How I used AI
-
-I used an AI assistant (Claude) throughout the build:
-
-- To turn the requirements into the Dataverse table design (columns, data types, required fields, choice values) and into the approval rules (who approves, what the outcomes are, what happens on each outcome).
-- To suggest Power Fx formulas for the form, the days calculation and the dashboard counts, and the flow expressions for the approval email.
-- To debug problems as I went. For example, the approval condition always rejecting requests because the outcome value was compared against the wrong text, and a dashboard formula failing because of a column name clash.
-
-I built and tested each step myself in Power Apps and Power Automate, and I checked the results against test requests.
-
 ## How to import
 
 1. In Power Apps, select an environment with Dataverse (a free Developer Plan environment works).

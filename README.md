@@ -2,8 +2,6 @@
 
 A small low-code business app built on the Microsoft Power Platform: employees submit leave requests through a form, the manager approves or rejects by email, the request status updates automatically, and a dashboard shows leave by status, team and month.
 
-Built in about a day as a portfolio project (Power Apps, Power Automate, Dataverse).
-
 ## The business problem
 
 In many teams, leave requests still travel by email or paper. Requests get lost, managers have no single place to see what is pending, and HR has to retype everything into a spreadsheet to see who is off and when.
